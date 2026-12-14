@@ -20,15 +20,29 @@ def run():
         raise RuntimeError("Insufficient candles")
     stamp = int(closed[-1][0])
     price = float(closed[-1][4])
-    if price <= 0:
+    if not __import__('math').isfinite(price) or price <= 0:
         raise RuntimeError("Invalid price")
+    now = datetime.now(timezone.utc).timestamp()
+    if not 0 <= now - (stamp + 900) <= 1800:
+        raise RuntimeError("Stale or future candle")
     initial = cfg["initial_eur"]
     state = json.loads(path.read_text()) if path.exists() else {
         "started": stamp, "last": 0, "portfolios": {
             name: {"cash": initial, "btc": 0, "fees": 0, "halted": False, "trades": []}
             for name in cfg["strategies"]}}
     if stamp <= state["last"]:
+        print("No new closed candle")
         return
+    if state["last"] and stamp - state["last"] > 900:
+        state.setdefault("gaps", []).append({"from": state["last"], "to": stamp, "missing": (stamp-state["last"])//900-1})
+    # Execute at a quote observed after the signal, never at the historical close.
+    with urllib.request.urlopen("https://api.kraken.com/0/public/Ticker?pair=XBTEUR", timeout=30) as response:
+        ticker = json.load(response)
+    if ticker["error"]:
+        raise RuntimeError(ticker["error"])
+    price = float(next(iter(ticker["result"].values()))["c"][0])
+    if not __import__("math").isfinite(price) or price <= 0:
+        raise RuntimeError("Invalid execution quote")
     if stamp - state["started"] >= cfg["trial_days"] * 86400:
         print("Trial complete")
         return
@@ -58,6 +72,9 @@ def run():
             p["trades"].append({"time":stamp,"side":"sell","btc":qty,"price":price*(1-slip),"fee":gross*fee})
         p["equity"] = round(p["cash"] + p["btc"]*price, 2)
         p["return_pct"] = round((p["equity"]/initial-1)*100, 3)
+        p["peak_equity"] = max(p.get("peak_equity", initial), p["equity"])
+        p["max_drawdown_pct"] = max(p.get("max_drawdown_pct", 0), 100*(1-p["equity"]/p["peak_equity"]))
+    state.setdefault("history", []).append({"time":stamp,"price":price,"equity":{n:p["equity"] for n,p in state["portfolios"].items()}})
     state.update(last=stamp, price=price, updated=datetime.now(timezone.utc).isoformat())
     path.parent.mkdir(exist_ok=True)
     tmp = path.with_suffix(".tmp")
