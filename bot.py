@@ -3,7 +3,7 @@ import urllib.request
 from pathlib import Path
 from datetime import datetime, timezone
 from strategies import signals
-from backtest import daily_signal, candles
+from backtest import daily_signal, candles as fetch_daily_candles
 
 ROOT = Path(__file__).resolve().parent
 cfg = json.loads((ROOT / "config.json").read_text())
@@ -49,7 +49,7 @@ def run():
         return
     fee = cfg["fee_fraction"]
     slip = cfg["slippage_fraction"]
-    daily = candles(1440)
+    daily = fetch_daily_candles(1440)
     if not 0 <= now - (daily[-1][0]+86400) < 86400:
         raise RuntimeError("Stale daily candle")
     state["portfolios"].setdefault("daily", {"cash":initial,"btc":0,"fees":0,"halted":False,"trades":[],"started":stamp})
