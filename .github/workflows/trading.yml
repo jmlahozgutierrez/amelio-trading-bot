@@ -1,8 +1,9 @@
 name: Amelio paper trading
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '11,26,41,56 * * * *'
+  push:
+    branches: [main]
+    paths: ['trigger.txt']
 permissions:
   contents: write
 concurrency:
