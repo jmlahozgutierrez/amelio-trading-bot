@@ -3,6 +3,7 @@ import urllib.request
 from pathlib import Path
 from datetime import datetime, timezone
 from strategies import signals
+from backtest import daily_signal, candles
 
 ROOT = Path(__file__).resolve().parent
 cfg = json.loads((ROOT / "config.json").read_text())
@@ -48,10 +49,18 @@ def run():
         return
     fee = cfg["fee_fraction"]
     slip = cfg["slippage_fraction"]
+    daily = candles(1440)
+    if not 0 <= now - (daily[-1][0]+86400) < 86400:
+        raise RuntimeError("Stale daily candle")
+    state["portfolios"].setdefault("daily", {"cash":initial,"btc":0,"fees":0,"halted":False,"trades":[],"started":stamp})
+    daily_new = daily[-1][0] != state.get("daily_last")
+    intraday = signals([float(c[4]) for c in closed])
     for name, p in state["portfolios"].items():
-        signal = signals([float(c[4]) for c in closed])[name]
+        signal = (daily_signal([c[2] for c in daily]) if daily_new else "wait") if name == "daily" else intraday[name]
         equity = p["cash"] + p["btc"] * price
-        if name != "hold" and equity <= initial * (1-cfg["halt_loss_fraction"]):
+        peak = max(p.get("peak_equity", initial), equity)
+        p["peak_equity"] = peak
+        if name != "hold" and equity <= max(initial, peak) * (1-cfg["halt_loss_fraction"]):
             p["halted"] = True
         if p["halted"]:
             signal = "sell"
@@ -75,6 +84,7 @@ def run():
         p["peak_equity"] = max(p.get("peak_equity", initial), p["equity"])
         p["max_drawdown_pct"] = max(p.get("max_drawdown_pct", 0), 100*(1-p["equity"]/p["peak_equity"]))
     state.setdefault("history", []).append({"time":stamp,"price":price,"equity":{n:p["equity"] for n,p in state["portfolios"].items()}})
+    state["daily_last"] = daily[-1][0]
     state.update(last=stamp, price=price, updated=datetime.now(timezone.utc).isoformat())
     path.parent.mkdir(exist_ok=True)
     tmp = path.with_suffix(".tmp")
