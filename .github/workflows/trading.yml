@@ -19,6 +19,9 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest -v
       - run: python bot.py
+      - name: Historical report (manual runs)
+        if: github.event_name == 'workflow_dispatch'
+        run: python backtest.py > data/backtest.json
       - name: Save simulation state
         run: |
           git config user.name "amelio-bot"
