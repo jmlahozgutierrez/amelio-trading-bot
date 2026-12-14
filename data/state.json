@@ -1,11 +1,11 @@
 {
   "started": 1797176700,
-  "last": 1797201000,
+  "last": 1797237000,
   "portfolios": {
     "trend": {
-      "cash": 750,
-      "btc": 0.0056142283297578345,
-      "fees": 0.9960159362549801,
+      "cash": 994.1847604971111,
+      "btc": 0,
+      "fees": 1.9766776249983984,
       "halted": false,
       "trades": [
         {
@@ -14,10 +14,19 @@
           "btc": 0.0056142283297578345,
           "price": 44352.308,
           "fee": 0.9960159362549801
+        },
+        {
+          "time": 1797237000,
+          "side": "sell",
+          "btc": 0.0056142283297578345,
+          "price": 43668.587700000004,
+          "fee": 0.9806616887434182
         }
       ],
-      "equity": 998.76,
-      "return_pct": -0.124
+      "equity": 994.18,
+      "return_pct": -0.582,
+      "peak_equity": 1000,
+      "max_drawdown_pct": 0.5820000000000047
     },
     "rebound": {
       "cash": 1000,
@@ -26,7 +35,9 @@
       "halted": false,
       "trades": [],
       "equity": 1000.0,
-      "return_pct": 0.0
+      "return_pct": 0.0,
+      "peak_equity": 1000,
+      "max_drawdown_pct": 0
     },
     "mixed": {
       "cash": 1000,
@@ -35,7 +46,9 @@
       "halted": false,
       "trades": [],
       "equity": 1000.0,
-      "return_pct": 0.0
+      "return_pct": 0.0,
+      "peak_equity": 1000,
+      "max_drawdown_pct": 0
     },
     "hold": {
       "cash": 0,
@@ -51,10 +64,45 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 993.19,
-      "return_pct": -0.681
+      "equity": 979.83,
+      "return_pct": -2.017,
+      "peak_equity": 1000,
+      "max_drawdown_pct": 2.016999999999991
+    },
+    "daily": {
+      "cash": 1000,
+      "btc": 0,
+      "fees": 0,
+      "halted": false,
+      "trades": [],
+      "started": 1797237000,
+      "peak_equity": 1000,
+      "equity": 1000.0,
+      "return_pct": 0.0,
+      "max_drawdown_pct": 0
     }
   },
-  "price": 44308.0,
-  "updated": "2026-12-13T22:49:45.270432+00:00"
+  "price": 43712.3,
+  "updated": "2026-12-14T08:52:50.438737+00:00",
+  "gaps": [
+    {
+      "from": 1797201000,
+      "to": 1797237000,
+      "missing": 39
+    }
+  ],
+  "history": [
+    {
+      "time": 1797237000,
+      "price": 43712.3,
+      "equity": {
+        "trend": 994.18,
+        "rebound": 1000.0,
+        "mixed": 1000.0,
+        "hold": 979.83,
+        "daily": 1000.0
+      }
+    }
+  ],
+  "daily_last": 1797120000
 }

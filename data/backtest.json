@@ -1,0 +1,64 @@
+{
+  "15": {
+    "start": 1796634900,
+    "end": 1797237000,
+    "bars": 670,
+    "results": {
+      "trend": {
+        "equity": 970.74,
+        "return_pct": -2.926,
+        "max_drawdown_pct": 2.926,
+        "trades": 18,
+        "fees": 17.88,
+        "halted": false
+      },
+      "rebound": {
+        "equity": 994.89,
+        "return_pct": -0.511,
+        "max_drawdown_pct": 1.154,
+        "trades": 15,
+        "fees": 15.0,
+        "halted": false
+      },
+      "mixed": {
+        "equity": 995.34,
+        "return_pct": -0.466,
+        "max_drawdown_pct": 0.466,
+        "trades": 4,
+        "fees": 3.98,
+        "halted": false
+      },
+      "hold": {
+        "equity": 968.1,
+        "return_pct": -3.19,
+        "max_drawdown_pct": 9.644,
+        "trades": 1,
+        "fees": 3.98,
+        "halted": false
+      }
+    }
+  },
+  "1440": {
+    "start": 1739318400,
+    "end": 1797120000,
+    "bars": 670,
+    "results": {
+      "daily": {
+        "equity": 989.61,
+        "return_pct": -1.039,
+        "max_drawdown_pct": 5.263,
+        "trades": 8,
+        "fees": 7.96,
+        "halted": true
+      },
+      "hold": {
+        "equity": 475.0,
+        "return_pct": -52.5,
+        "max_drawdown_pct": 62.469,
+        "trades": 1,
+        "fees": 3.98,
+        "halted": false
+      }
+    }
+  }
+}
