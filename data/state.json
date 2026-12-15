@@ -1,6 +1,6 @@
 {
   "started": 1797176700,
-  "last": 1797306300,
+  "last": 1797309900,
   "portfolios": {
     "trend": {
       "cash": 994.1847604971111,
@@ -29,15 +29,23 @@
       "max_drawdown_pct": 0.5820000000000047
     },
     "rebound": {
-      "cash": 1000,
-      "btc": 0,
-      "fees": 0,
+      "cash": 750,
+      "btc": 0.005970994868890754,
+      "fees": 0.9960159362549801,
       "halted": false,
-      "trades": [],
-      "equity": 1000.0,
-      "return_pct": 0.0,
+      "trades": [
+        {
+          "time": 1797309900,
+          "side": "buy",
+          "btc": 0.005970994868890754,
+          "price": 41702.260599999994,
+          "fee": 0.9960159362549801
+        }
+      ],
+      "equity": 998.76,
+      "return_pct": -0.124,
       "peak_equity": 1000,
-      "max_drawdown_pct": 0
+      "max_drawdown_pct": 0.12400000000000189
     },
     "mixed": {
       "cash": 1000,
@@ -64,10 +72,10 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 939.43,
-      "return_pct": -6.057,
+      "equity": 933.84,
+      "return_pct": -6.616,
       "peak_equity": 1000,
-      "max_drawdown_pct": 6.057000000000001
+      "max_drawdown_pct": 6.616
     },
     "daily": {
       "cash": 1000,
@@ -82,8 +90,8 @@
       "max_drawdown_pct": 0
     }
   },
-  "price": 41909.9,
-  "updated": "2026-12-15T04:03:12.203495+00:00",
+  "price": 41660.6,
+  "updated": "2026-12-15T05:08:52.218634+00:00",
   "gaps": [
     {
       "from": 1797201000,
@@ -148,6 +156,11 @@
     {
       "from": 1797302700,
       "to": 1797306300,
+      "missing": 3
+    },
+    {
+      "from": 1797306300,
+      "to": 1797309900,
       "missing": 3
     }
   ],
@@ -292,6 +305,17 @@
         "rebound": 1000.0,
         "mixed": 1000.0,
         "hold": 939.43,
+        "daily": 1000.0
+      }
+    },
+    {
+      "time": 1797309900,
+      "price": 41660.6,
+      "equity": {
+        "trend": 994.18,
+        "rebound": 998.76,
+        "mixed": 1000.0,
+        "hold": 933.84,
         "daily": 1000.0
       }
     }
