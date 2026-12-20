@@ -28,6 +28,7 @@ jobs:
           set -euo pipefail
           git config user.name "amelio-bot"
           git config user.email "amelio-bot@users.noreply.github.com"
+          failures=0
           cycles=4
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then cycles=1; fi
           for ((i=0; i<cycles; i++)); do
@@ -37,8 +38,17 @@ jobs:
               sleep "$((target-now))"
             fi
             git pull --rebase origin main
-            python bot.py
+            if ! python bot.py; then
+              echo "::error::Simulation cycle $((i+1)) failed; remaining cycles will still be attempted"
+              failures=$((failures+1))
+              continue
+            fi
+            if ! python report.py; then
+              echo "::error::Report generation failed; portfolio state will still be persisted"
+              failures=$((failures+1))
+            fi
             git add data/state.json
+            if [ -f data/report.json ]; then git add data/report.json; fi
             if ! git diff --cached --quiet; then
               git commit -m "Update virtual portfolios"
               for attempt in 1 2 3; do
@@ -49,6 +59,7 @@ jobs:
               done
             fi
           done
+          if [ "$failures" -gt 0 ]; then exit 1; fi
       - name: Historical report (manual runs)
         if: github.event_name == 'workflow_dispatch'
         run: |

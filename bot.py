@@ -1,4 +1,5 @@
 import json
+import math
 import urllib.request
 from pathlib import Path
 from datetime import datetime, timezone
@@ -54,9 +55,14 @@ def run():
         raise RuntimeError("Stale daily candle")
     state["portfolios"].setdefault("daily", {"cash":initial,"btc":0,"fees":0,"halted":False,"trades":[],"started":stamp})
     daily_new = daily[-1][0] != state.get("daily_last")
-    intraday = signals([float(c[4]) for c in closed])
+    closes = [float(c[4]) for c in closed]
+    if any(not math.isfinite(c) or c <= 0 for c in closes):
+        raise RuntimeError("Invalid signal close")
+    intraday = signals(closes)
+    trend_spread_pct = 100 * ((sum(closes[-10:]) / 10) / (sum(closes[-50:]) / 50) - 1)
+    daily_action = daily_signal([c[2] for c in daily])
     for name, p in state["portfolios"].items():
-        signal = (daily_signal([c[2] for c in daily]) if daily_new else "wait") if name == "daily" else intraday[name]
+        signal = (daily_action if daily_new else "wait") if name == "daily" else intraday[name]
         equity = p["cash"] + p["btc"] * price
         peak = max(p.get("peak_equity", initial), equity)
         p["peak_equity"] = peak
@@ -84,6 +90,13 @@ def run():
         p["peak_equity"] = max(p.get("peak_equity", initial), p["equity"])
         p["max_drawdown_pct"] = max(p.get("max_drawdown_pct", 0), 100*(1-p["equity"]/p["peak_equity"]))
     state.setdefault("history", []).append({"time":stamp,"price":price,"equity":{n:p["equity"] for n,p in state["portfolios"].items()}})
+    # Research-only data: signal and quote, not additional portfolio capital.
+    state.setdefault("observations", []).append({
+        "time": stamp, "observed_at": datetime.now(timezone.utc).isoformat(),
+        "price": price, "trend_spread_pct": trend_spread_pct,
+        "signals": intraday, "daily_signal": daily_action,
+        "daily_new": daily_new,
+    })
     state["daily_last"] = daily[-1][0]
     state.update(last=stamp, price=price, updated=datetime.now(timezone.utc).isoformat())
     path.parent.mkdir(exist_ok=True)
