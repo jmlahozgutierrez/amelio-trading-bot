@@ -3,18 +3,18 @@
   "audit": {
     "paper_only": true,
     "started": 1797176700,
-    "last": 1797787800,
-    "updated": "2026-12-20T17:45:21.352690+00:00",
+    "last": 1797788700,
+    "updated": "2026-12-20T18:07:22.895612+00:00",
     "portfolios": {
       "trend": {
         "initial_eur": 1000,
-        "equity_eur": 980.92,
-        "net_pnl_eur": -19.08000000000004,
-        "net_return_pct": -1.9080000000000041,
+        "equity_eur": 980.59,
+        "net_pnl_eur": -19.409999999999968,
+        "net_return_pct": -1.9409999999999967,
         "fees_eur": 14.924601070049182,
         "spread_fx_slippage_eur": 3.7309010849356525,
         "total_cost_eur": 18.655502154984834,
-        "pnl_before_observed_costs_eur": -0.4244978450152068,
+        "pnl_before_observed_costs_eur": -0.7544978450151341,
         "turnover_eur": 3730.901084935873,
         "movements": 15,
         "closed_round_trips": 7,
@@ -23,7 +23,7 @@
         "gross_wins_erased_by_costs": 0,
         "realized_net_eur": -17.838078577674366,
         "realized_gross_eur": -0.4273475877792521,
-        "exposure_pct": 25.359670368396422,
+        "exposure_pct": 25.33455150242958,
         "drawdown_pct": 2.0090000000000052,
         "halted": false
       },
@@ -71,13 +71,13 @@
       },
       "hold": {
         "initial_eur": 1000,
-        "equity_eur": 983.34,
-        "net_pnl_eur": -16.659999999999968,
-        "net_return_pct": -1.6659999999999968,
+        "equity_eur": 982.04,
+        "net_pnl_eur": -17.960000000000036,
+        "net_return_pct": -1.7960000000000036,
         "fees_eur": 3.9840637450199203,
         "spread_fx_slippage_eur": 0.9950209153395235,
         "total_cost_eur": 4.979084660359444,
-        "pnl_before_observed_costs_eur": -11.680915339640524,
+        "pnl_before_observed_costs_eur": -12.980915339640593,
         "turnover_eur": 995.0209153396405,
         "movements": 1,
         "closed_round_trips": 0,
@@ -114,28 +114,28 @@
     },
     "all_portfolios": {
       "initial_eur": 5000,
-      "equity_eur": 4956.78,
-      "net_return_pct": -0.8644000000000096,
+      "equity_eur": 4955.15,
+      "net_return_pct": -0.8970000000000034,
       "fees_eur": 32.87887143451929,
       "total_cost_eur": 41.09735507809633,
-      "pnl_before_observed_costs_eur": -2.122644921903703
+      "pnl_before_observed_costs_eur": -3.7526449219036984
     },
     "active": {
       "initial_eur": 4000,
-      "equity_eur": 3973.44,
-      "net_return_pct": -0.6639999999999979,
+      "equity_eur": 3973.11,
+      "net_return_pct": -0.6722499999999965,
       "fees_eur": 28.894807689499373,
       "total_cost_eur": 36.11827041773688,
-      "pnl_before_observed_costs_eur": 9.558270417736821
+      "pnl_before_observed_costs_eur": 9.228270417736894
     },
     "cash_benchmark_return_pct": 0.0,
-    "hold_return_pct": -1.6659999999999968,
-    "advantage_vs_hold_pp": 1.001999999999999,
+    "hold_return_pct": -1.7960000000000036,
+    "advantage_vs_hold_pp": 1.1237500000000071,
     "coverage": {
-      "expected_intervals": 680,
+      "expected_intervals": 681,
       "reported_missing_intervals": 185,
-      "inferred_coverage_pct": 72.79411764705883,
-      "retained_history_rows": 467,
+      "inferred_coverage_pct": 72.83406754772393,
+      "retained_history_rows": 468,
       "note": "Inferred from reported gaps; early rows may not be retained."
     },
     "warnings": [],
@@ -148,16 +148,16 @@
   "research": {
     "paper_only": true,
     "research_only": true,
-    "observations": 35,
+    "observations": 36,
     "first": 1797756300,
-    "last": 1797787800,
+    "last": 1797788700,
     "results": {
       "trend_reference": {
-        "equity_eur": 991.219625439086,
-        "return_pct": -0.8780374560913962,
+        "equity_eur": 990.8901723484928,
+        "return_pct": -0.9109827651507252,
         "movements": 3,
         "fees_eur": 2.9657844693138795,
-        "max_drawdown_pct": 0.8780374560913962,
+        "max_drawdown_pct": 0.9109827651507252,
         "halted": false
       },
       "trend_buffer_0_25pp": {
