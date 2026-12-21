@@ -3,8 +3,8 @@
   "audit": {
     "paper_only": true,
     "started": 1797176700,
-    "last": 1797867900,
-    "updated": "2026-12-21T16:00:20.805532+00:00",
+    "last": 1797868800,
+    "updated": "2026-12-21T16:15:20.664579+00:00",
     "portfolios": {
       "trend": {
         "initial_eur": 1000,
@@ -29,13 +29,13 @@
       },
       "rebound": {
         "initial_eur": 1000,
-        "equity_eur": 989.29,
-        "net_pnl_eur": -10.710000000000036,
-        "net_return_pct": -1.0710000000000037,
+        "equity_eur": 989.59,
+        "net_pnl_eur": -10.409999999999968,
+        "net_return_pct": -1.0409999999999968,
         "fees_eur": 14.960240869056356,
         "spread_fx_slippage_eur": 3.7398199535559797,
         "total_cost_eur": 18.700060822612336,
-        "pnl_before_observed_costs_eur": 7.9900608226123,
+        "pnl_before_observed_costs_eur": 8.290060822612368,
         "turnover_eur": 3739.8199535562867,
         "movements": 15,
         "closed_round_trips": 7,
@@ -44,7 +44,7 @@
         "gross_wins_erased_by_costs": 1,
         "realized_net_eur": -8.963768624888104,
         "realized_gross_eur": 8.491521032634438,
-        "exposure_pct": 25.09413504886214,
+        "exposure_pct": 25.116843200202943,
         "drawdown_pct": 1.5696374790086787,
         "halted": false
       },
@@ -71,13 +71,13 @@
       },
       "hold": {
         "initial_eur": 1000,
-        "equity_eur": 944.12,
-        "net_pnl_eur": -55.879999999999995,
-        "net_return_pct": -5.588,
+        "equity_eur": 945.29,
+        "net_pnl_eur": -54.710000000000036,
+        "net_return_pct": -5.471000000000004,
         "fees_eur": 3.9840637450199203,
         "spread_fx_slippage_eur": 0.9950209153395235,
         "total_cost_eur": 4.979084660359444,
-        "pnl_before_observed_costs_eur": -50.90091533964055,
+        "pnl_before_observed_costs_eur": -49.73091533964059,
         "turnover_eur": 995.0209153396405,
         "movements": 1,
         "closed_round_trips": 0,
@@ -114,28 +114,28 @@
     },
     "all_portfolios": {
       "initial_eur": 5000,
-      "equity_eur": 4907.51,
-      "net_return_pct": -1.8497999999999903,
+      "equity_eur": 4908.98,
+      "net_return_pct": -1.820400000000011,
       "fees_eur": 36.8405668460979,
       "total_cost_eur": 46.04946974090542,
-      "pnl_before_observed_costs_eur": -46.44053025909459
+      "pnl_before_observed_costs_eur": -44.97053025909456
     },
     "active": {
       "initial_eur": 4000,
-      "equity_eur": 3963.39,
-      "net_return_pct": -0.9152500000000008,
+      "equity_eur": 3963.69,
+      "net_return_pct": -0.9077499999999961,
       "fees_eur": 32.856503101077976,
       "total_cost_eur": 41.070385080545975,
-      "pnl_before_observed_costs_eur": 4.460385080545963
+      "pnl_before_observed_costs_eur": 4.7603850805460315
     },
     "cash_benchmark_return_pct": 0.0,
-    "hold_return_pct": -5.588,
-    "advantage_vs_hold_pp": 4.672749999999999,
+    "hold_return_pct": -5.471000000000004,
+    "advantage_vs_hold_pp": 4.563250000000007,
     "coverage": {
-      "expected_intervals": 769,
+      "expected_intervals": 770,
       "reported_missing_intervals": 190,
-      "inferred_coverage_pct": 75.2925877763329,
-      "retained_history_rows": 551,
+      "inferred_coverage_pct": 75.32467532467533,
+      "retained_history_rows": 552,
       "note": "Inferred from reported gaps; early rows may not be retained."
     },
     "warnings": [],
@@ -148,9 +148,9 @@
   "research": {
     "paper_only": true,
     "research_only": true,
-    "observations": 119,
+    "observations": 120,
     "first": 1797756300,
-    "last": 1797867900,
+    "last": 1797868800,
     "results": {
       "trend_reference": {
         "equity_eur": 986.9385629650524,
