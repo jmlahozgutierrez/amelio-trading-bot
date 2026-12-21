@@ -1,6 +1,6 @@
 {
   "started": 1797176700,
-  "last": 1797822900,
+  "last": 1797824700,
   "portfolios": {
     "trend": {
       "cash": 976.6360877832022,
@@ -224,10 +224,10 @@
           "fee": 0.9960159362549801
         }
       ],
-      "equity": 990.68,
-      "return_pct": -0.932,
+      "equity": 989.85,
+      "return_pct": -1.015,
       "peak_equity": 1002.5971404804504,
-      "max_drawdown_pct": 1.2265285810168614
+      "max_drawdown_pct": 1.2714120124401984
     },
     "mixed": {
       "cash": 997.4614948427712,
@@ -269,8 +269,8 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 958.78,
-      "return_pct": -4.122,
+      "equity": 955.53,
+      "return_pct": -4.447,
       "peak_equity": 1000,
       "max_drawdown_pct": 10.492
     },
@@ -287,8 +287,8 @@
       "max_drawdown_pct": 0
     }
   },
-  "price": 42772.9,
-  "updated": "2026-12-21T03:30:21.260375+00:00",
+  "price": 42628.1,
+  "updated": "2026-12-21T04:04:56.946544+00:00",
   "gaps": [
     {
       "from": 1797201000,
@@ -454,6 +454,11 @@
       "from": 1797795000,
       "to": 1797799500,
       "missing": 4
+    },
+    {
+      "from": 1797822900,
+      "to": 1797824700,
+      "missing": 1
     }
   ],
   "history": [
@@ -5978,6 +5983,17 @@
         "hold": 958.78,
         "daily": 1000.0
       }
+    },
+    {
+      "time": 1797824700,
+      "price": 42628.1,
+      "equity": {
+        "trend": 976.64,
+        "rebound": 989.85,
+        "mixed": 997.46,
+        "hold": 955.53,
+        "daily": 1000.0
+      }
     }
   ],
   "daily_last": 1797724800,
@@ -6956,6 +6972,20 @@
       "signals": {
         "trend": "sell",
         "rebound": "wait",
+        "mixed": "sell",
+        "hold": "buy"
+      },
+      "daily_signal": "sell",
+      "daily_new": false
+    },
+    {
+      "time": 1797824700,
+      "observed_at": "2026-12-21T04:04:56.946526+00:00",
+      "price": 42628.1,
+      "trend_spread_pct": -1.2743223376702861,
+      "signals": {
+        "trend": "sell",
+        "rebound": "buy",
         "mixed": "sell",
         "hold": "buy"
       },
