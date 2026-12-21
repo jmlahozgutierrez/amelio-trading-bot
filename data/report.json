@@ -3,8 +3,8 @@
   "audit": {
     "paper_only": true,
     "started": 1797176700,
-    "last": 1797840900,
-    "updated": "2026-12-21T08:30:20.784495+00:00",
+    "last": 1797841800,
+    "updated": "2026-12-21T08:45:21.081795+00:00",
     "portfolios": {
       "trend": {
         "initial_eur": 1000,
@@ -71,13 +71,13 @@
       },
       "hold": {
         "initial_eur": 1000,
-        "equity_eur": 956.37,
-        "net_pnl_eur": -43.629999999999995,
-        "net_return_pct": -4.363,
+        "equity_eur": 957.96,
+        "net_pnl_eur": -42.039999999999964,
+        "net_return_pct": -4.203999999999996,
         "fees_eur": 3.9840637450199203,
         "spread_fx_slippage_eur": 0.9950209153395235,
         "total_cost_eur": 4.979084660359444,
-        "pnl_before_observed_costs_eur": -38.65091533964055,
+        "pnl_before_observed_costs_eur": -37.060915339640516,
         "turnover_eur": 995.0209153396405,
         "movements": 1,
         "closed_round_trips": 0,
@@ -114,11 +114,11 @@
     },
     "all_portfolios": {
       "initial_eur": 5000,
-      "equity_eur": 4921.51,
-      "net_return_pct": -1.569799999999999,
+      "equity_eur": 4923.1,
+      "net_return_pct": -1.537999999999995,
       "fees_eur": 35.844550909842916,
       "total_cost_eur": 44.804698575815536,
-      "pnl_before_observed_costs_eur": -33.68530142418447
+      "pnl_before_observed_costs_eur": -32.09530142418444
     },
     "active": {
       "initial_eur": 4000,
@@ -129,13 +129,13 @@
       "pnl_before_observed_costs_eur": 4.965613915456075
     },
     "cash_benchmark_return_pct": 0.0,
-    "hold_return_pct": -4.363,
-    "advantage_vs_hold_pp": 3.4914999999999976,
+    "hold_return_pct": -4.203999999999996,
+    "advantage_vs_hold_pp": 3.3324999999999934,
     "coverage": {
-      "expected_intervals": 739,
+      "expected_intervals": 740,
       "reported_missing_intervals": 190,
-      "inferred_coverage_pct": 74.2895805142084,
-      "retained_history_rows": 521,
+      "inferred_coverage_pct": 74.32432432432432,
+      "retained_history_rows": 522,
       "note": "Inferred from reported gaps; early rows may not be retained."
     },
     "warnings": [],
@@ -148,9 +148,9 @@
   "research": {
     "paper_only": true,
     "research_only": true,
-    "observations": 89,
+    "observations": 90,
     "first": 1797756300,
-    "last": 1797840900,
+    "last": 1797841800,
     "results": {
       "trend_reference": {
         "equity_eur": 986.9385629650524,
