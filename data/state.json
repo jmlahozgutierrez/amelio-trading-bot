@@ -1,6 +1,6 @@
 {
   "started": 1797176700,
-  "last": 1797916500,
+  "last": 1797918300,
   "portfolios": {
     "trend": {
       "cash": 726.6360877832022,
@@ -128,10 +128,10 @@
           "fee": 0.9960159362549801
         }
       ],
-      "equity": 975.87,
-      "return_pct": -2.413,
+      "equity": 974.6,
+      "return_pct": -2.54,
       "peak_equity": 1000,
-      "max_drawdown_pct": 2.5330000000000075
+      "max_drawdown_pct": 2.539999999999998
     },
     "rebound": {
       "cash": 987.509482080384,
@@ -297,8 +297,8 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 943.5,
-      "return_pct": -5.65,
+      "equity": 938.68,
+      "return_pct": -6.132,
       "peak_equity": 1000,
       "max_drawdown_pct": 10.492
     },
@@ -315,8 +315,8 @@
       "max_drawdown_pct": 0
     }
   },
-  "price": 42091.5,
-  "updated": "2026-12-22T05:30:21.609395+00:00",
+  "price": 41876.3,
+  "updated": "2026-12-22T06:00:34.909341+00:00",
   "gaps": [
     {
       "from": 1797201000,
@@ -496,6 +496,11 @@
     {
       "from": 1797884100,
       "to": 1797885900,
+      "missing": 1
+    },
+    {
+      "from": 1797916500,
+      "to": 1797918300,
       "missing": 1
     }
   ],
@@ -7132,6 +7137,17 @@
         "hold": 943.5,
         "daily": 1000.0
       }
+    },
+    {
+      "time": 1797918300,
+      "price": 41876.3,
+      "equity": {
+        "trend": 974.6,
+        "rebound": 987.51,
+        "mixed": 997.46,
+        "hold": 938.68,
+        "daily": 1000.0
+      }
     }
   ],
   "daily_last": 1797811200,
@@ -9521,6 +9537,20 @@
       "observed_at": "2026-12-22T05:30:21.609379+00:00",
       "price": 42091.5,
       "trend_spread_pct": 1.311216763481271,
+      "signals": {
+        "trend": "buy",
+        "rebound": "wait",
+        "mixed": "wait",
+        "hold": "buy"
+      },
+      "daily_signal": "sell",
+      "daily_new": false
+    },
+    {
+      "time": 1797918300,
+      "observed_at": "2026-12-22T06:00:34.909325+00:00",
+      "price": 41876.3,
+      "trend_spread_pct": 0.961689137198829,
       "signals": {
         "trend": "buy",
         "rebound": "wait",
