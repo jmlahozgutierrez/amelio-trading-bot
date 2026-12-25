@@ -1,6 +1,6 @@
 {
   "started": 1797176700,
-  "last": 1798190100,
+  "last": 1798195500,
   "portfolios": {
     "trend": {
       "cash": 713.8568314864415,
@@ -212,8 +212,8 @@
           "fee": 0.9960159362549801
         }
       ],
-      "equity": 967.56,
-      "return_pct": -3.244,
+      "equity": 969.36,
+      "return_pct": -3.064,
       "peak_equity": 1000,
       "max_drawdown_pct": 4.127999999999998
     },
@@ -465,9 +465,9 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 1049.0,
-      "return_pct": 4.9,
-      "peak_equity": 1049.0,
+      "equity": 1056.43,
+      "return_pct": 5.643,
+      "peak_equity": 1056.43,
       "max_drawdown_pct": 10.492
     },
     "daily": {
@@ -483,8 +483,8 @@
       "max_drawdown_pct": 0
     }
   },
-  "price": 46797.8,
-  "updated": "2026-12-25T09:30:21.632776+00:00",
+  "price": 47129.3,
+  "updated": "2026-12-25T11:00:55.205555+00:00",
   "gaps": [
     {
       "from": 1797201000,
@@ -705,6 +705,11 @@
       "from": 1798161300,
       "to": 1798163100,
       "missing": 1
+    },
+    {
+      "from": 1798190100,
+      "to": 1798195500,
+      "missing": 5
     }
   ],
   "history": [
@@ -10332,6 +10337,17 @@
         "hold": 1049.0,
         "daily": 1000.0
       }
+    },
+    {
+      "time": 1798195500,
+      "price": 47129.3,
+      "equity": {
+        "trend": 969.36,
+        "rebound": 988.47,
+        "mixed": 990.07,
+        "hold": 1056.43,
+        "daily": 1000.0
+      }
     }
   ],
   "daily_last": 1798070400,
@@ -16533,6 +16549,20 @@
         "trend": "buy",
         "rebound": "wait",
         "mixed": "wait",
+        "hold": "buy"
+      },
+      "daily_signal": "sell",
+      "daily_new": false
+    },
+    {
+      "time": 1798195500,
+      "observed_at": "2026-12-25T11:00:55.205541+00:00",
+      "price": 47129.3,
+      "trend_spread_pct": 1.316477684181483,
+      "signals": {
+        "trend": "buy",
+        "rebound": "sell",
+        "mixed": "sell",
         "hold": "buy"
       },
       "daily_signal": "sell",
