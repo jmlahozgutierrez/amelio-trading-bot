@@ -1,6 +1,6 @@
 {
   "started": 1797176700,
-  "last": 1798277400,
+  "last": 1798281900,
   "portfolios": {
     "trend": {
       "cash": 955.7480347192375,
@@ -420,8 +420,8 @@
           "fee": 0.9960159362549801
         }
       ],
-      "equity": 985.4,
-      "return_pct": -1.46,
+      "equity": 987.27,
+      "return_pct": -1.273,
       "peak_equity": 1002.5971404804504,
       "max_drawdown_pct": 1.86686553598997
     },
@@ -521,8 +521,8 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 1026.55,
-      "return_pct": 2.655,
+      "equity": 1034.29,
+      "return_pct": 3.429,
       "peak_equity": 1056.43,
       "max_drawdown_pct": 10.492
     },
@@ -539,8 +539,8 @@
       "max_drawdown_pct": 0
     }
   },
-  "price": 45796.5,
-  "updated": "2026-12-26T09:45:21.003954+00:00",
+  "price": 46141.5,
+  "updated": "2026-12-26T11:00:06.963932+00:00",
   "gaps": [
     {
       "from": 1797201000,
@@ -770,6 +770,11 @@
     {
       "from": 1798270200,
       "to": 1798274700,
+      "missing": 4
+    },
+    {
+      "from": 1798277400,
+      "to": 1798281900,
       "missing": 4
     }
   ],
@@ -11366,6 +11371,17 @@
         "hold": 1026.55,
         "daily": 1000.0
       }
+    },
+    {
+      "time": 1798281900,
+      "price": 46141.5,
+      "equity": {
+        "trend": 955.75,
+        "rebound": 987.27,
+        "mixed": 987.07,
+        "hold": 1034.29,
+        "daily": 1000.0
+      }
     }
   ],
   "daily_last": 1798156800,
@@ -18795,6 +18811,20 @@
       "observed_at": "2026-12-26T09:45:21.003939+00:00",
       "price": 45796.5,
       "trend_spread_pct": -0.6791303371601609,
+      "signals": {
+        "trend": "sell",
+        "rebound": "wait",
+        "mixed": "sell",
+        "hold": "buy"
+      },
+      "daily_signal": "sell",
+      "daily_new": false
+    },
+    {
+      "time": 1798281900,
+      "observed_at": "2026-12-26T11:00:06.963915+00:00",
+      "price": 46141.5,
+      "trend_spread_pct": -0.6165888054578295,
       "signals": {
         "trend": "sell",
         "rebound": "wait",
