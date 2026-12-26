@@ -1,6 +1,6 @@
 {
   "started": 1797176700,
-  "last": 1798308900,
+  "last": 1798310700,
   "portfolios": {
     "trend": {
       "cash": 705.7480347192375,
@@ -240,8 +240,8 @@
           "fee": 0.9960159362549801
         }
       ],
-      "equity": 955.51,
-      "return_pct": -4.449,
+      "equity": 955.35,
+      "return_pct": -4.465,
       "peak_equity": 1000,
       "max_drawdown_pct": 4.5980000000000025
     },
@@ -535,8 +535,8 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 1038.73,
-      "return_pct": 3.873,
+      "equity": 1038.09,
+      "return_pct": 3.809,
       "peak_equity": 1056.43,
       "max_drawdown_pct": 10.492
     },
@@ -553,8 +553,8 @@
       "max_drawdown_pct": 0
     }
   },
-  "price": 46339.6,
-  "updated": "2026-12-26T18:30:21.005935+00:00",
+  "price": 46311.1,
+  "updated": "2026-12-26T19:01:22.819360+00:00",
   "gaps": [
     {
       "from": 1797201000,
@@ -795,6 +795,11 @@
       "from": 1798291800,
       "to": 1798296300,
       "missing": 4
+    },
+    {
+      "from": 1798308900,
+      "to": 1798310700,
+      "missing": 1
     }
   ],
   "history": [
@@ -11687,6 +11692,17 @@
         "hold": 1038.73,
         "daily": 1000.0
       }
+    },
+    {
+      "time": 1798310700,
+      "price": 46311.1,
+      "equity": {
+        "trend": 955.35,
+        "rebound": 986.08,
+        "mixed": 987.07,
+        "hold": 1038.09,
+        "daily": 1000.0
+      }
     }
   ],
   "daily_last": 1798156800,
@@ -19494,6 +19510,20 @@
       "observed_at": "2026-12-26T18:30:21.005920+00:00",
       "price": 46339.6,
       "trend_spread_pct": 0.3405465293077281,
+      "signals": {
+        "trend": "buy",
+        "rebound": "sell",
+        "mixed": "sell",
+        "hold": "buy"
+      },
+      "daily_signal": "sell",
+      "daily_new": false
+    },
+    {
+      "time": 1798310700,
+      "observed_at": "2026-12-26T19:01:22.819337+00:00",
+      "price": 46311.1,
+      "trend_spread_pct": 0.4134037533346291,
       "signals": {
         "trend": "buy",
         "rebound": "sell",
