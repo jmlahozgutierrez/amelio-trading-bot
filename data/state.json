@@ -1,6 +1,6 @@
 {
   "started": 1797176700,
-  "last": 1798455600,
+  "last": 1798456500,
   "portfolios": {
     "trend": {
       "cash": 948.6744512373084,
@@ -598,8 +598,8 @@
           "fee": 3.9840637450199203
         }
       ],
-      "equity": 1013.84,
-      "return_pct": 1.384,
+      "equity": 1014.06,
+      "return_pct": 1.406,
       "peak_equity": 1056.43,
       "max_drawdown_pct": 10.492
     },
@@ -616,8 +616,8 @@
       "max_drawdown_pct": 0
     }
   },
-  "price": 45229.3,
-  "updated": "2026-12-28T11:15:21.352786+00:00",
+  "price": 45239.2,
+  "updated": "2026-12-28T11:30:21.456217+00:00",
   "gaps": [
     {
       "from": 1797201000,
@@ -13507,6 +13507,17 @@
         "hold": 1013.84,
         "daily": 1000.0
       }
+    },
+    {
+      "time": 1798456500,
+      "price": 45239.2,
+      "equity": {
+        "trend": 948.67,
+        "rebound": 978.33,
+        "mixed": 982.96,
+        "hold": 1014.06,
+        "daily": 1000.0
+      }
     }
   ],
   "daily_last": 1798329600,
@@ -23512,6 +23523,20 @@
       "observed_at": "2026-12-28T11:15:21.352773+00:00",
       "price": 45229.3,
       "trend_spread_pct": -0.49602988359923605,
+      "signals": {
+        "trend": "sell",
+        "rebound": "sell",
+        "mixed": "sell",
+        "hold": "buy"
+      },
+      "daily_signal": "sell",
+      "daily_new": false
+    },
+    {
+      "time": 1798456500,
+      "observed_at": "2026-12-28T11:30:21.456204+00:00",
+      "price": 45239.2,
+      "trend_spread_pct": -0.42957515440056326,
       "signals": {
         "trend": "sell",
         "rebound": "sell",
